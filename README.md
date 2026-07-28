@@ -69,23 +69,23 @@ Reconstruction quality is evaluated using Mean Squared Error (MSE) and Peak Sign
 
 ### Grayscale PCA basis
 
-![Top grayscale eigenpatches](results/grayscale_top8_eigenpatches.png)
+![Top grayscale eigenpatches](Results/grayscale_top8_eigenpatches.png)
 
 ### Grayscale reconstruction
 
 | K = 2 | K = 20 |
 |---|---|
-| ![Grayscale reconstruction with K=2](results/grayscale_comparison_k2.png) | ![Grayscale reconstruction with K=20](results/grayscale_comparison_k20.png) |
+| ![Grayscale reconstruction with K=2](Results/grayscale_comparison_k2.png) | ![Grayscale reconstruction with K=20](Results/grayscale_comparison_k20.png) |
 
 ### RGB PCA basis
 
-![Top RGB eigenpatches](results/rgb_top8_eigenpatches.png)
+![Top RGB eigenpatches](Results/rgb_top8_eigenpatches.png)
 
 ### RGB reconstruction
 
 | K = 2 | K = 20 |
 |---|---|
-| ![RGB reconstruction with K=2](results/rgb_comparison_k2.png) | ![RGB reconstruction with K=20](results/rgb_comparison_k20.png) |
+| ![RGB reconstruction with K=2](Results/rgb_comparison_k2.png) | ![RGB reconstruction with K=20](Results/rgb_comparison_k20.png) |
 
 ### Reconstruction quality
 
